@@ -1,7 +1,7 @@
 export class Book {
     constructor(title,author,genre)
     {
-        this.id = crypto.getRandomValues
+        this.id = crypto.randomUUID();
         this.title = title;
         this.author = author;
         this.genre= genre;

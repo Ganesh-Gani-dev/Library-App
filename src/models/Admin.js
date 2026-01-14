@@ -1,6 +1,6 @@
 import {User} from "./User.js"
 
-class Admin extends User 
+export class Admin extends User 
 {
    constructor(name,email)
    {
